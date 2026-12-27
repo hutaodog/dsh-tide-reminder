@@ -1,0 +1,55 @@
+{
+  "name": "@local/dsh-tide-reminder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DeepSeek API peak / off-peak tide card and transition reminders for DeepSeek Harness (DSH).",
+  "author": "hutaodog",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "reminder"
+  ],
+  "homepage": "https://github.com/hutaodog/dsh-tide-reminder#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hutaodog/dsh-tide-reminder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hutaodog/dsh-tide-reminder/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: tide-reminder
+      name: '@local/dsh-tide-reminder'

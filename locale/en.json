@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek tide reminders",
+    "description": "Shows the current DeepSeek API peak or off-peak period in the sidebar and pops up a flat, native-feeling alert when the period changes. Click DeepSeek 潮汐 above Settings to choose one of eight popup styles, turn transition reminders on or off, or preview the selected alert. The clock, rules, popup rendering and preferences live locally in this app: no API key, model request or account data is used. Reminders only fire while DSH is open; quitting DSH stops them. The built-in rule pack covers mainland China statutory holidays through 2027-12-31 and must be updated for later dates."
+  }
+}
