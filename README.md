@@ -112,7 +112,7 @@ dsh-tide-reminder/
 │  ├─ build.cjs             把各源模块 / CSS 内联进 client.js
 │  └─ smoke-factory.cjs     校验 ModuleLoader 包装、依赖接线与两个 slot 注册
 ├─ tests/core.test.cjs      63 项离线单元 / 约束检查
-├─ docs/preview.png         README 界面示意图（不是实机截图）
+├─ docs/preview.{png,svg}   README 界面示意图（不是实机截图）及其可编辑 SVG 源稿
 ├─ CHANGELOG.md             版本记录
 ├─ LICENSE                  MIT
 └─ README.md

@@ -35,4 +35,11 @@ First public release.
 - The reminder banner clears the Windows title-bar controls and keeps a pure vertical
   motion path.
 
+### Documentation
+
+- Refined the README preview illustration: centered the wave glyph inside its app tile,
+  rebuilt the sun rays symmetrically, moved the widget progress ring clear of the header
+  badge, balanced the countdown and target time, and published the editable SVG source
+  alongside the rendered PNG.
+
 [0.1.0]: https://github.com/hutaodog/dsh-tide-reminder/releases/tag/v0.1.0
